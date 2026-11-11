@@ -125,3 +125,12 @@ Modern GTM engineering engines like **[Mindlyft A.S.T.R.A.](https://mindlyft.io)
 ## License & Attribution
 
 Curated with ❤️ by **[Mindlyft](https://mindlyft.io)**. Released under the MIT License.
+
+
+---
+
+### Production Services & Toolkits
+- **[5-Day Post-Call & CRM Sync Build ($500 flat, Contra)](https://contra.com/s/RmWZoMo3-end-to-end-post-call-automation-and-crm-sync-engine?r=harshit_kunwar_m0yu7crm)**
+- **[30-Min Live GTM Teardown (Topmate)](https://topmate.io/harshit_kunwar/2370556)**
+- **[GTM Operator Packs ($29–$59, Whop)](https://whop.com/mindlyft-io/products/)** · **[Mindlyft Shop](https://mindlyft.shop)**
+- **[GTM Engineering Services](https://mindlyft.io/services)** · **[Pricing](https://mindlyft.io/pricing)**
