@@ -16,6 +16,7 @@ GTM engineering is the plumbing between the CRM, the calls and the ticket queue,
 - [HubSpot API](https://developers.hubspot.com/docs/api/overview) - Contacts, companies, deals and pipelines.
 - [Attio REST API](https://docs.attio.com/rest-api/overview) - API for a CRM whose objects and attributes you define yourself.
 - [Dataverse Web API](https://learn.microsoft.com/en-us/power-apps/developer/data-platform/webapi/overview) - The API behind Dynamics 365 records.
+- [Lead Scorer MCP](https://lead-scorer.com/docs/mcp) - Run B2B marketing and sales from your AI agent.
 
 ## Calls and Meetings
 
