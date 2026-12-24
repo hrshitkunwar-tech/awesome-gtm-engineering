@@ -24,6 +24,7 @@ GTM engineering is the plumbing between the CRM, the calls and the ticket queue,
 - [Dialpad API](https://developers.dialpad.com) - Calls, contacts and event subscriptions.
 - [Zoom API](https://developers.zoom.us) - Meetings, recordings and webhooks.
 - [Google Meet REST API](https://developers.google.com/workspace/meet/api/guides/overview) - Conference records, participants and artifacts from Meet.
+- [Autotouch AI MCP & API](https://www.autotouch.ai/docs/api/connect-chatgpt-claude) - Remote MCP server and API for B2B account research, verified contact enrichment, multichannel email and LinkedIn sequences, parallel dialing, and two-way HubSpot and Attio sync.
 
 ## Tickets and Team Chat
 
